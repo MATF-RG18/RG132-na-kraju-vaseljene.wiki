@@ -1,1 +1,1 @@
-Welcome to the RG132-na-kraju-vaseljene wiki!
+Izvestaji o projektu "Na kraju Vaseljene"
