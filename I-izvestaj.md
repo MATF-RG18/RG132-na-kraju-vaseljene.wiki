@@ -10,4 +10,4 @@
 * Izgled igraca
 
 ### Izgled projekta:
-![](https://github.com/MATF-RG18/RG132-na-kraju-vaseljene/blob/master/Screenshots/Screenshot%20from%202019-08-14%2009-39-47.png)
+![](https://github.com/MATF-RG18/RG132-na-kraju-vaseljene/blob/master/Screenshots/Screenshot1.png)
